@@ -2,8 +2,8 @@ import {
  ProductButtons,
  ProductImage,
  ProductTitle,
- ShoppingCard,
-} from "../components/ShoppingCard";
+ ProductCard,
+} from "../components";
 
 const product = {
  id: "1",
@@ -24,11 +24,11 @@ export const ShoppingPage = () => {
      flexWrap: "wrap",
     }}
    >
-    <ShoppingCard product={product}>
+    <ProductCard product={product}>
      <ProductImage />
      <ProductTitle title={""} />
      <ProductButtons />
-    </ShoppingCard>
+    </ProductCard>
    </div>
   </div>
  );
